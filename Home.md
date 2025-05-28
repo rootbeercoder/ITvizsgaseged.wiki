@@ -1,1 +1,1 @@
-# # Köszöntünk az ITvizsgasegéd GitHub Wiki oldalán!
+# Köszöntünk az ITvizsgasegéd GitHub Wiki oldalán!
