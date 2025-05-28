@@ -6,3 +6,6 @@
 * chmod +x script.sh  <==> futtathatóvá tétel
 * ipcalc 0.0.0.0  <==> egyszerű IP-cím kalkuláció
 * ipcalc 0.0.0.0 -s 25 25  <==> IP-cím kalkuláció kiosztható IP-cím kalkulációval
+* ping 8.8.8.8  <==> egyszerű útvonal ellenőrzés
+* netstat -an  <==> hálózati statisztika
+* 
