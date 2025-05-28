@@ -1,2 +1,1 @@
-Welcome to the ITvizsgaseged wiki!
-elso
+# # Köszöntünk az ITvizsgasegéd GitHub Wiki oldalán!
