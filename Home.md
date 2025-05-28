@@ -1,5 +1,5 @@
 # Köszöntünk az ITvizsgasegéd GitHub Wiki oldalán!
----
+
 Ez a nyilvános jegyzettár segít a technikumi Informatikus vizsgákra való felkészülésben.
 Legyen szó:
 - Ágazati alapvizsgáról
