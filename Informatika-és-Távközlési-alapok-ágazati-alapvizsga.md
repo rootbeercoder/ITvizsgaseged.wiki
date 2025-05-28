@@ -10,7 +10,7 @@
 * netstat -an  <==> hálózati statisztika
 * 
 
-Adatbázis fogalmak:
+### Adatbázis fogalmak:
 * Elsődleges kulcs (PRIMARY KEY)
 * Idegen kulcs (FOREIGN KEY)
 * Normalizálás
