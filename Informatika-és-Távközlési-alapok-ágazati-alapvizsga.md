@@ -15,3 +15,9 @@
 * Idegen kulcs (FOREIGN KEY)
 * Normalizálás
 * Kapcsolatok: 1:1, 1:N, N:M
+
+### Távközlési Alapfogalmak:
+* Jel, zaj, torzítás
+* Digitális és analóg jel
+* Közeg: vezetékes, vezeték nélküli
+* Multiplexálás
