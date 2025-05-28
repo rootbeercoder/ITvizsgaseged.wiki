@@ -7,5 +7,7 @@ Legyen szó:
 - Szoftverfejlesztő és -tesztelő vizsgáról
 
 A cél, hogy gyorsan visszakereshető, érthető, jól rendszerezett példák álljanak rendelkezésre.
----
+
+***
+
 **A tartalmak általános tudásanyagot tartalmaznak, nem konkrét vizsgamegoldásokat!**
